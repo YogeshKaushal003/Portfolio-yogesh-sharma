@@ -1,152 +1,532 @@
-<!DOCTYPE html>
-<html lang="en">
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yogesh Sharma | Backend Developer Portfolio</title>
-    <meta name="description" content="Personal portfolio of Yogesh Sharma – Python backend developer specializing in Django, Flask, and AI integration.">
-    <meta name="author" content="Yogesh Sharma">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="favicon_io/android-chrome-192x192.png" type="image/x-icon">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yogesh Sharma | Full-Stack Developer & Agentic AI Engineer</title>
+  <meta name="description" content="Yogesh Sharma — Full-Stack Developer & Agentic AI Engineer. 2+ years building scalable REST APIs, RAG pipelines and multi-agent systems with Django, FastAPI, LangChain, React.js and Next.js." />
+  <meta name="author" content="Yogesh Sharma" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#07080c" />
+  <meta name="keywords" content="Full-Stack Developer, Agentic AI, Python, Django, FastAPI, LangChain, RAG, React, Next.js, Node.js, PostgreSQL, AWS, Docker" />
 
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Yogesh Sharma | Full-Stack Developer & Agentic AI Engineer" />
+  <meta property="og:description" content="Scalable REST APIs, RAG pipelines and multi-agent systems. Django · FastAPI · LangChain · React · Next.js." />
+  <meta property="og:url" content="https://portfolio-yogesh-sharma.vercel.app" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="favicon_io/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png" />
+  <link rel="manifest" href="favicon_io/site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind via CDN (no build step -> deploys as-is on Vercel) -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="tailwind.config.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="early.js"></script>
 </head>
-<body>
-    <!-- Header Section -->
-    <header class="header">
-        <div class="container">
-            <h1 class="name">Yogesh Sharma</h1>
-            <p class="tagline">Python Developer | Building Intelligent Backend Systems with Python, Django & Generative AI</p>
-            <div class="cta-buttons">
-                <a href="https://www.linkedin.com/in/yogesh-sharma-997539218?jobid=1234&lipi=urn%3Ali%3Apage%3Ad_jobs_easyapply_pdfgenresume%3BOThtTVvCSOyiw%2F8eSgOg0A%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_jobs_easyapply_pdfgenresume-v02_profile" target="_blank" class="btn btn-primary">View LinkedIn</a>
-                <a  href="https://mail.google.com/mail/?view=cm&fs=1&to=yks162003@mail.com"  target="_blank" class="btn btn-secondary">Contact Me</a>
-            </div>
-        </div>
-    </header>
 
-    <!-- Summary Section -->
-    <section class="summary">
-        <div class="container">
-            <h2>Summary</h2>
-            <p>Motivated Associate Python Developer with 1 year of hands-on backend development experience using Django. Skilled in RESTful API development, PostgreSQL/MySQL, and Git. Experienced in AI integration, including Generative AI, chatbot development, and RAG-based systems. Eager to contribute clean code and innovation.</p>
+<body class="bg-ink-950 text-zinc-300 font-sans antialiased selection:bg-accent/30 selection:text-white">
+  <!-- Ambient background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" id="bgGlow" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Custom cursor (fine pointers only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header id="nav" class="fixed inset-x-0 top-0 z-50">
+    <nav class="nav-shell mx-auto mt-3 flex max-w-6xl items-center justify-between rounded-2xl px-4 py-2.5 sm:px-5" aria-label="Primary">
+      <a href="#home" class="group flex items-center gap-2.5 font-semibold text-white" aria-label="Yogesh Sharma — home">
+        <span class="logo-mark font-mono text-[13px]">YS</span>
+        <span class="hidden text-sm tracking-tight sm:block">Yogesh Sharma</span>
+      </a>
+
+      <ul class="hidden items-center gap-1 md:flex">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <a href="assets/Yogesh_Sharma_Resume.pdf" download class="btn btn-ghost !py-2 !px-3.5 hidden text-[13px] sm:inline-flex">
+          <i data-lucide="download" class="h-3.5 w-3.5"></i> Resume
+        </a>
+        <button id="menuBtn" class="icon-btn md:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu" class="h-5 w-5" id="menuIcon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu mx-3 md:hidden" hidden>
+      <ul class="glass flex flex-col rounded-2xl p-2">
+        <li><a class="mobile-link" href="#about">About</a></li>
+        <li><a class="mobile-link" href="#skills">Skills</a></li>
+        <li><a class="mobile-link" href="#experience">Experience</a></li>
+        <li><a class="mobile-link" href="#projects">Projects</a></li>
+        <li><a class="mobile-link" href="#contact">Contact</a></li>
+        <li><a class="mobile-link text-accent-soft" href="assets/Yogesh_Sharma_Resume.pdf" download>Download Resume</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="home" class="relative flex min-h-[100svh] items-start px-5 pb-16 pt-28 sm:items-center sm:px-8 sm:pt-32">
+      <div class="mx-auto grid w-full max-w-6xl items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
+        <div>
+          <div class="hero-in inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl sm:rounded-full border border-white/10 bg-white/[0.03] py-1.5 pl-2 pr-3.5 text-xs text-zinc-400 backdrop-blur">
+            <span class="status-dot"></span>
+            Open to Full-Stack &amp; Agentic AI roles
+            <span class="mx-1 h-3 w-px bg-white/10"></span>
+            <span class="whitespace-nowrap font-mono text-accent-soft" data-exp="short">2+ yrs</span>
+          </div>
+
+          <h1 class="hero-in mt-6 text-[2.6rem] font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl">
+            Full-Stack Developer<br />
+            <span class="gradient-text">&amp; Agentic AI Engineer</span>
+          </h1>
+
+          <p class="hero-in mt-6 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            I'm <span class="text-white">Yogesh Sharma</span> — I build
+            <span class="typed-wrap"><span id="typed" class="font-mono text-accent-soft"></span><span class="caret"></span></span>
+            <span class="block">Python-first backends (Django, FastAPI), React/Next.js frontends, and LLM systems that actually ship to production.</span>
+          </p>
+
+          <div class="hero-in mt-9 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="assets/Yogesh_Sharma_Resume.pdf" download class="btn btn-ghost">
+              <i data-lucide="download" class="h-4 w-4"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn-link">
+              Contact <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <ul class="hero-in mt-10 flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs text-zinc-500">
+            <li class="flex items-center gap-1.5"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i> Delhi NCR, India</li>
+            <li class="flex items-center gap-1.5"><i data-lucide="briefcase" class="h-3.5 w-3.5"></i> Oodles Technologies</li>
+            <li class="flex items-center gap-1.5"><i data-lucide="graduation-cap" class="h-3.5 w-3.5"></i> MCA · CGPA 9.3</li>
+          </ul>
         </div>
+
+        <!-- Code card -->
+        <div class="hero-in relative hidden lg:block">
+          <div class="code-glow" aria-hidden="true"></div>
+          <div class="glass spot relative overflow-hidden rounded-2xl" id="codeCard">
+            <div class="flex items-center gap-2 border-b border-white/[0.06] px-4 py-3">
+              <span class="h-2.5 w-2.5 rounded-full bg-[#ff5f57]"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-[#febc2e]"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-[#28c840]"></span>
+              <span class="ml-3 font-mono text-xs text-zinc-500">agent.py</span>
+            </div>
+<pre class="code-block" aria-label="Decorative code sample"><code><span class="cl"><span class="c-k">from</span> <span class="c-n">langchain</span> <span class="c-k">import</span> <span class="c-n">agents</span></span>
+<span class="cl"><span class="c-k">from</span> <span class="c-n">fastapi</span> <span class="c-k">import</span> <span class="c-n">FastAPI</span></span>
+<span class="cl"></span>
+<span class="cl"><span class="c-k">class</span> <span class="c-f">Engineer</span>:</span>
+<span class="cl">    name  = <span class="c-s">"Yogesh Sharma"</span></span>
+<span class="cl">    role  = <span class="c-s">"Full-Stack &amp; Agentic AI"</span></span>
+<span class="cl">    stack = [<span class="c-s">"Django"</span>, <span class="c-s">"FastAPI"</span>,</span>
+<span class="cl">             <span class="c-s">"LangChain"</span>, <span class="c-s">"Next.js"</span>]</span>
+<span class="cl"></span>
+<span class="cl">    <span class="c-k">def</span> <span class="c-f">ship</span>(self):</span>
+<span class="cl">        <span class="c-m"># REST · RAG · multi-agent</span></span>
+<span class="cl">        <span class="c-k">return</span> <span class="c-s">"production-ready"</span></span>
+<span class="cl"></span>
+<span class="cl"><span class="c-n">app</span> = <span class="c-f">FastAPI</span>()</span>
+<span class="cl"><span class="c-n">app</span>.<span class="c-f">mount</span>(<span class="c-s">"/rag"</span>, <span class="c-f">Engineer</span>().<span class="c-f">ship</span>())<span class="caret"></span></span></code></pre>
+          </div>
+
+          <div class="float-chip -left-8 bottom-24"><i data-lucide="zap" class="h-3.5 w-3.5 text-accent-cyan"></i> +40% throughput</div>
+          <div class="float-chip -right-4 -top-4" style="animation-delay:-3s"><i data-lucide="gauge" class="h-3.5 w-3.5 text-accent-soft"></i> 30% faster queries</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About">
+        <span></span>
+      </a>
     </section>
 
-    <!-- Top Skills Section -->
-    <section class="skills">
-        <div class="container">
-            <h2>Top Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">Django REST Framework</div>
-                <div class="skill-card">Django</div>
-                <div class="skill-card">Database Management System (DBMS)</div>
-                <div class="skill-card">Generative AI</div>
-                <div class="skill-card">Flask Web framework</div>
-                <div class="skill-card">JAVASCRIPT</div>
-                <div class="skill-card">OPENAI Integrations</div>
-                <div class="skill-card">Payment Integration</div>
-                <div class="skill-card">API And Backend Process Management</div>
-                <div class="skill-card full-width">Web Development</div>
+    <!-- ============ ABOUT + LIVE EXPERIENCE ============ -->
+    <section id="about" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow" data-reveal>// about</p>
+        <h2 class="section-title" data-reveal>Backend-focused. <span class="text-zinc-500">Full-stack delivery.</span></h2>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+          <div class="glass spot rounded-2xl p-6 sm:p-8" data-reveal>
+            <p class="text-[15px] leading-relaxed text-zinc-300 sm:text-base">
+              Backend-focused Full Stack Developer with <strong class="text-white">2+ years</strong> of experience building scalable
+              <strong class="text-white">REST APIs and microservices</strong> in Python (Django, Flask, FastAPI) and Node.js, with
+              React.js and Next.js for end-to-end delivery.
+            </p>
+            <p class="mt-4 text-[15px] leading-relaxed text-zinc-400 sm:text-base">
+              Applied AI specialist: <strong class="text-zinc-200">Retrieval-Augmented Generation (RAG)</strong> pipelines,
+              <strong class="text-zinc-200">LLM chatbots</strong>, and <strong class="text-zinc-200">multi-agent systems</strong>
+              using LangChain and vector databases. Strong in database design, system design, authentication (JWT / OAuth),
+              and cloud deployment (AWS, Azure, Docker, CI/CD).
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">LangChain</span>
+              <span class="tag">RAG</span><span class="tag">React.js</span><span class="tag">Next.js</span><span class="tag">AWS</span>
             </div>
+          </div>
+
+          <!-- Live experience counter -->
+          <div class="glass spot exp-card relative overflow-hidden rounded-2xl p-6 sm:p-8" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs uppercase tracking-widest text-zinc-500">Professional experience</span>
+              <span class="live-badge"><span class="status-dot"></span> Live</span>
+            </div>
+            <div class="mt-6 flex items-end gap-6">
+              <div>
+                <div class="exp-num" data-exp="years">0</div>
+                <div class="exp-label">years</div>
+              </div>
+              <div>
+                <div class="exp-num" data-exp="months">0</div>
+                <div class="exp-label">months</div>
+              </div>
+              <div>
+                <div class="exp-num text-zinc-400" data-exp="days">0</div>
+                <div class="exp-label">days</div>
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-between border-t border-white/[0.06] pt-4 font-mono text-xs text-zinc-500">
+              <span>since Jun 2024</span>
+              <span class="text-accent-soft tabular-nums" data-exp="clock">00:00:00</span>
+            </div>
+          </div>
         </div>
+
+        <!-- Impact metrics -->
+        <div class="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <div class="glass spot metric rounded-2xl p-5" data-reveal>
+            <div class="metric-num"><span data-count="40">0</span>%</div>
+            <div class="metric-label">Reliability &amp; throughput gain with Celery + Redis pipelines</div>
+          </div>
+          <div class="glass spot metric rounded-2xl p-5" data-reveal>
+            <div class="metric-num"><span data-count="30">0</span>%</div>
+            <div class="metric-label">Faster response times via PostgreSQL / MySQL tuning</div>
+          </div>
+          <div class="glass spot metric rounded-2xl p-5" data-reveal>
+            <div class="metric-num"><span data-count="0" data-zero>Zero</span></div>
+            <div class="metric-label">Downtime releases on AWS &amp; Azure with CI/CD</div>
+          </div>
+          <div class="glass spot metric rounded-2xl p-5" data-reveal>
+            <div class="metric-num"><span data-count="3">0</span></div>
+            <div class="metric-label">Products shipped: fintech, AI resume builder, multi-agent platform</div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section class="experience">
-        <div class="container">
-            <h2>Experience at Oodles Technologies</h2>
-            <div class="experience-items">
-                <div class="experience-item">
-                    <h3>Associate Consultant Developer</h3>
-                    <p class="duration">November 2024 - Present (9 months)</p>
-                    <p class="location">Gurugram, Haryana, India</p>
-                </div>
-                <div class="experience-item">
-                    <h3>Assistant Consultant Developer</h3>
-                    <p class="duration">June 2024 - October 2024 (5 months)</p>
-                    <p class="location">Gurugram, Haryana, India</p>
-                </div>
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow" data-reveal>// skills &amp; tech stack</p>
+        <h2 class="section-title" data-reveal>The toolkit I ship with.</h2>
+        <p class="section-sub" data-reveal>From database schema to LLM orchestration to deployment pipeline.</p>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+          <article class="glass spot skill-card rounded-2xl p-6">
+            <div class="skill-icon"><i data-lucide="layout-dashboard" class="h-5 w-5"></i></div>
+            <h3 class="skill-title">Frontend</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">JavaScript</span>
+              <span class="chip">HTML</span><span class="chip">CSS</span>
             </div>
+          </article>
+
+          <article class="glass spot skill-card rounded-2xl p-6">
+            <div class="skill-icon"><i data-lucide="server" class="h-5 w-5"></i></div>
+            <h3 class="skill-title">Backend</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Python</span><span class="chip">Django</span><span class="chip">Django REST Framework</span>
+              <span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">Node.js</span>
+              <span class="chip">REST APIs</span><span class="chip">Microservices</span><span class="chip">Celery</span>
+            </div>
+          </article>
+
+          <article class="glass spot skill-card rounded-2xl p-6">
+            <div class="skill-icon"><i data-lucide="database" class="h-5 w-5"></i></div>
+            <h3 class="skill-title">Databases</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span>
+              <span class="chip">Redis</span><span class="chip">SQL</span>
+            </div>
+          </article>
+
+          <article class="glass spot skill-card rounded-2xl p-6">
+            <div class="skill-icon"><i data-lucide="cloud" class="h-5 w-5"></i></div>
+            <h3 class="skill-title">Cloud / DevOps</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">AWS (EC2, S3)</span><span class="chip">Azure</span><span class="chip">Docker</span>
+              <span class="chip">GitHub Actions</span><span class="chip">CI/CD</span><span class="chip">Git</span><span class="chip">GitHub</span>
+            </div>
+          </article>
+
+          <article class="glass spot skill-card skill-ai rounded-2xl p-6 sm:col-span-2 lg:col-span-2">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <div class="skill-icon"><i data-lucide="bot" class="h-5 w-5"></i></div>
+                <h3 class="skill-title">Agentic AI / LLM</h3>
+              </div>
+              <span class="hidden rounded-full border border-accent/30 bg-accent/10 px-3 py-1 font-mono text-[11px] text-accent-soft sm:block">core focus</span>
+            </div>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip chip-hot">LangChain</span><span class="chip chip-hot">OpenAI API</span>
+              <span class="chip chip-hot">Retrieval-Augmented Generation (RAG)</span><span class="chip chip-hot">Multi-Agent Systems</span>
+              <span class="chip">LLM Chatbots</span><span class="chip">FAISS</span><span class="chip">ChromaDB</span><span class="chip">Pinecone</span>
+            </div>
+          </article>
+
+          <article class="glass spot skill-card sm:col-span-2 lg:col-span-3 rounded-2xl p-6">
+            <div class="skill-icon"><i data-lucide="layers" class="h-5 w-5"></i></div>
+            <h3 class="skill-title">Concepts</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">System Design</span><span class="chip">Authentication (JWT, OAuth)</span>
+              <span class="chip">Agile / Scrum</span>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Specialized Expertise Section -->
-    <section class="expertise">
-        <div class="container">
-            <h2>Specialized Expertise</h2>
-            <div class="expertise-grid">
-                <div class="expertise-item">
-                    <div class="expertise-icon">🧠</div>
-                    <h3>Generative AI</h3>
-                    <p>Building intelligent systems with advanced AI models.</p>
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow" data-reveal>// experience</p>
+        <h2 class="section-title" data-reveal>Shipping production systems.</h2>
+
+        <div class="mt-12 grid gap-14 lg:grid-cols-[1.4fr_1fr]">
+          <!-- Work timeline -->
+          <div class="timeline" id="timelineWork">
+            <div class="tl-track"><div class="tl-progress"></div></div>
+
+            <article class="tl-item" data-reveal>
+              <span class="tl-node"><span></span></span>
+              <div class="glass spot rounded-2xl p-6 sm:p-7">
+                <div class="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">
+                  <div>
+                    <h3 class="text-lg font-semibold text-white">Associate Consultant Developer</h3>
+                    <p class="text-sm text-accent-soft">Oodles Technologies Pvt Ltd</p>
+                  </div>
+                  <div class="text-right font-mono text-xs text-zinc-500">
+                    <div class="flex items-center justify-end gap-2"><span>Jun 2024 – Present</span><span class="live-badge !py-0.5"><span class="status-dot"></span>Now</span></div>
+                    <div class="mt-1">Gurugram, India · <span class="text-zinc-400" data-exp="short">2+ yrs</span></div>
+                  </div>
                 </div>
-                <div class="expertise-item">
-                    <div class="expertise-icon">💬</div>
-                    <h3>Chatbots</h3>
-                    <p>Developing conversational AI for various applications.</p>
+
+                <ul class="impact-list mt-5">
+                  <li>
+                    <i data-lucide="shield-check"></i>
+                    <span>Designed and shipped <b>secure REST APIs</b> using Django, Flask, FastAPI, and Node.js for production client systems across multiple engagements.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="zap"></i>
+                    <span>Built <b>asynchronous task pipelines</b> with Celery and Redis, improving system reliability and throughput by <b class="hl">40%</b>.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="gauge"></i>
+                    <span>Optimized <b>PostgreSQL and MySQL</b> performance through indexing and query tuning, achieving <b class="hl">30% faster</b> response times.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="rocket"></i>
+                    <span>Automated <b>CI/CD</b> with GitHub Actions and Docker, deploying to AWS and Azure with <b class="hl">zero-downtime</b> releases.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="users"></i>
+                    <span>Owned client requirements <b>end to end</b>: API design, business logic, deployment, and production support.</span>
+                  </li>
+                </ul>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                  <span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">Celery</span><span class="tag">Redis</span>
+                  <span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">AWS</span><span class="tag">Azure</span>
                 </div>
-                <div class="expertise-item">
-                    <div class="expertise-icon">🗄️</div>
-                    <h3>RAG Systems</h3>
-                    <p>Implementing Retrieval-Augmented Generation for context-aware responses.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Education timeline -->
+          <div>
+            <h3 class="mb-6 flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-zinc-500" data-reveal>
+              <i data-lucide="graduation-cap" class="h-4 w-4"></i> Education
+            </h3>
+            <div class="timeline timeline-sm" id="timelineEdu">
+              <div class="tl-track"><div class="tl-progress"></div></div>
+
+              <article class="tl-item" data-reveal>
+                <span class="tl-node"><span></span></span>
+                <div class="glass spot rounded-xl p-5">
+                  <div class="font-mono text-xs text-zinc-500">2024 – 2026</div>
+                  <h4 class="mt-1 font-semibold text-white">Master of Computer Applications (MCA), Online</h4>
+                  <p class="text-sm text-zinc-400">Parul University · Vadodara, India</p>
+                  <span class="tag mt-3">CGPA 9.3</span>
                 </div>
-                <div class="expertise-item">
-                    <div class="expertise-icon">⚡</div>
-                    <h3>API Engineering</h3>
-                    <p>Designing and building robust, scalable APIs.</p>
+              </article>
+
+              <article class="tl-item" data-reveal>
+                <span class="tl-node"><span></span></span>
+                <div class="glass spot rounded-xl p-5">
+                  <div class="font-mono text-xs text-zinc-500">2023 – 2025</div>
+                  <h4 class="mt-1 font-semibold text-white">Diploma in Programming (BS Degree Program), Online</h4>
+                  <p class="text-sm text-zinc-400">IIT Madras · India</p>
                 </div>
+              </article>
+
+              <article class="tl-item" data-reveal>
+                <span class="tl-node"><span></span></span>
+                <div class="glass spot rounded-xl p-5">
+                  <div class="font-mono text-xs text-zinc-500">2020 – 2023</div>
+                  <h4 class="mt-1 font-semibold text-white">Bachelor of Computer Applications (BCA)</h4>
+                  <p class="text-sm text-zinc-400">Kurukshetra University · India</p>
+                  <span class="tag mt-3">CGPA 8.8</span>
+                </div>
+              </article>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Education Master's Section -->
-    <section class="education-masters">
-        <div class="container">
-            <h2>Education: Master's Degree</h2>
-            <div class="education-item">
-                <h3>Parul University, Vadodara</h3>
-                <p class="degree">Master in Computer Application, Computer Science</p>
-                <p class="duration">September 2024 - September 2026</p>
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow" data-reveal>// featured projects</p>
+        <h2 class="section-title" data-reveal>Things I've built.</h2>
+        <p class="section-sub" data-reveal>Fintech, generative AI and multi-agent automation — designed and built end to end.</p>
+
+        <div class="mt-10 grid gap-5 lg:grid-cols-6" data-stagger>
+          <!-- meCarreira -->
+          <article class="glass spot project-card rounded-2xl p-6 sm:p-8 lg:col-span-6">
+            <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr]">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 font-mono text-xs text-zinc-500">
+                  <span class="badge badge-hot">Featured</span><span>Fintech · Blockchain</span><span>·</span><span>2025 – Present</span>
+                </div>
+                <h3 class="project-title">meCarreira <span class="text-zinc-500">— Football Player Trading Platform</span></h3>
+                <p class="mt-3 text-[15px] leading-relaxed text-zinc-400">
+                  Full Stack Developer on a Switzerland-based platform where users trade football player tokens like stocks and earn rewards. Owning the Django backend and React.js frontend end to end.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                  <span class="tag">Django</span><span class="tag">React.js</span><span class="tag">REST APIs</span><span class="tag">PostgreSQL</span><span class="tag">Blockchain</span>
+                </div>
+                <div class="mt-7 flex flex-wrap gap-3">
+                  <a href="https://mecarreira.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary !py-2.5">
+                    Live Site <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                  </a>
+                </div>
+              </div>
+              <ul class="impact-list self-center">
+                <li><i data-lucide="database"></i><span>Designed <b>REST APIs</b>, business logic and <b>PostgreSQL</b> architecture powering real-time trading and portfolio management.</span></li>
+                <li><i data-lucide="shield-check"></i><span>Implemented <b>secure authentication</b> and transaction validation integrated with on-chain layers.</span></li>
+                <li><i data-lucide="layout-dashboard"></i><span>Built responsive, data-driven <b>React.js</b> interfaces consuming Django REST APIs.</span></li>
+              </ul>
             </div>
+          </article>
+
+          <!-- Internexxus -->
+          <article class="glass spot project-card rounded-2xl p-6 sm:p-7 lg:col-span-3">
+            <div class="flex flex-wrap items-center gap-2 font-mono text-xs text-zinc-500">
+              <span class="badge">Generative AI</span><span>Jul 2025 – Dec 2025</span>
+            </div>
+            <h3 class="project-title">Internexxus <span class="text-zinc-500">— AI-Powered Resume Builder</span></h3>
+            <p class="mt-3 text-[15px] leading-relaxed text-zinc-400">
+              Full-stack resume builder with OpenAI-driven content suggestions and dynamic PDF generation, delivered through a responsive Next.js / React interface with multiple resume templates.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="tag">Next.js</span><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">OpenAI API</span>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="https://internexxus.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost !py-2 text-[13px]">
+                Live Site <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Ryxen -->
+          <article class="glass spot project-card rounded-2xl p-6 sm:p-7 lg:col-span-3">
+            <div class="flex flex-wrap items-center gap-2 font-mono text-xs text-zinc-500">
+              <span class="badge badge-cyan">Agentic AI</span><span>Jan 2025 – Jun 2025</span>
+            </div>
+            <h3 class="project-title">Ryxen AI <span class="text-zinc-500">— Multi-Agent Automation Platform</span></h3>
+            <p class="mt-3 text-[15px] leading-relaxed text-zinc-400">
+              Agentic platform for intelligent task automation using multi-agent orchestration with LangChain and OpenAI, with RAG pipelines on ChromaDB vector retrieval served through FastAPI endpoints.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">FastAPI</span><span class="tag">ChromaDB</span><span class="tag">OpenAI</span>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Education Diploma & Bachelor's Section -->
-    <section class="education-other">
-        <div class="container">
-            <h2>Education: Diploma & Bachelor's</h2>
-            <div class="education-items">
-                <div class="education-item">
-                    <h3>Indian Institute of Technology, Madras</h3>
-                    <p class="degree">Diploma in Programming, Computer Engineering</p>
-                    <p class="duration">May 2023 - January 2025</p>
-                </div>
-                <div class="education-item">
-                    <h3>Kurukshetra University</h3>
-                    <p class="degree">Bachelors of Computer Application, Computer Science</p>
-                    <p class="duration">2020 - 2023</p>
-                </div>
-            </div>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section pb-10">
+      <div class="mx-auto max-w-4xl">
+        <div class="glass spot contact-card relative overflow-hidden rounded-3xl p-8 text-center sm:p-14" data-reveal>
+          <div class="contact-glow" aria-hidden="true"></div>
+          <p class="eyebrow justify-center">// contact</p>
+          <h2 class="section-title !mx-auto">Let's build something <span class="gradient-text">intelligent</span>.</h2>
+          <p class="mx-auto mt-4 max-w-xl text-zinc-400">
+            Looking for a Full-Stack Developer who can also ship agentic AI? I'm open to new opportunities — my inbox is always open.
+          </p>
+
+          <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
+            <a href="mailto:yks160703@gmail.com" class="btn btn-primary">
+              <i data-lucide="mail" class="h-4 w-4"></i> yks160703@gmail.com
+            </a>
+            <button type="button" id="copyEmail" class="btn btn-ghost" data-email="yks160703@gmail.com">
+              <i data-lucide="copy" class="h-4 w-4" id="copyIcon"></i> <span id="copyText">Copy email</span>
+            </button>
+          </div>
+
+          <div class="mt-8 flex items-center justify-center gap-3">
+            <a class="social" href="https://www.linkedin.com/in/yogesh-sharma-997539218/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+            <a class="social" href="mailto:yks160703@gmail.com" aria-label="Email">
+              <i data-lucide="mail" class="h-5 w-5"></i>
+            </a>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Connect Section -->
-    <section class="connect">
-        <div class="container">
-            <h2>Connect with Yogesh</h2>
-            <p class="connect-subtitle">Reach out for collaborations or inquiries.</p>
-            <div class="contact-links">
-                <div class="contact-item">
-                    <a href="mailto:yks162003@gmail.com">yks162003@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <a href="https://www.linkedin.com/in/yogesh-sharma-997539218/" target="_blank">LinkedIn Profile</a>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative z-10 border-t border-white/[0.06] px-5 py-8 sm:px-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 text-sm text-zinc-500 sm:flex-row">
+      <p>© <span id="year">2026</span> Yogesh Sharma · Delhi NCR, India</p>
+      <a href="#home" class="flex items-center gap-1.5 text-zinc-400 transition hover:text-white">Back to top <i data-lucide="arrow-up" class="h-3.5 w-3.5"></i></a>
+    </div>
+  </footer>
 
-   
-
-    <script src="script.js"></script>
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
